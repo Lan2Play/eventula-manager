@@ -539,7 +539,6 @@ wait-mysql: get-wait
 	/usr/src/app/resources/wait"
 
 
-
 ###############
 # DANGER ZONE #
 ###############
